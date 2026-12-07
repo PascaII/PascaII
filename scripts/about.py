@@ -54,9 +54,10 @@ STACK = [
     ("rust", "Rust"),
     ("typescript", "TypeScript"),
     ("pytorch", "PyTorch"),
-    ("nvidia", "CUDA"),
-    ("huggingface", "Diffusers"),
+    ("postgresql", "PostgreSQL"),
     ("docker", "Docker"),
+    ("amazonwebservices", "AWS"),
+    ("grafana", "Grafana"),
 ]
 
 THEMES = {
@@ -276,7 +277,10 @@ def font_css(text):
 
 
 def icon(name):
-    svg = fetch(ICON_URL.format(name), DATA / "icons" / f"{name}.svg").read_text()
+    url = ICON_URL.format(name)
+    if name == "amazonwebservices":  # dropped from Simple Icons in v14; v13 still has it
+        url = url.replace("simple-icons@15", "simple-icons@13")
+    svg = fetch(url, DATA / "icons" / f"{name}.svg").read_text()
     return re.search(r' d="([^"]+)"', svg).group(1)
 
 

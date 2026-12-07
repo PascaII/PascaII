@@ -14,7 +14,5 @@ I like making software fast and then proving it is. Five years at Partners Group
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/stack-dark.svg">
-  <img src="img/stack-light.svg" alt="Stack: Python, Rust, TypeScript, PyTorch, CUDA, Diffusers, Docker">
+  <img src="img/stack-light.svg" alt="Stack: Python, Rust, TypeScript, PyTorch, PostgreSQL, Docker, AWS, Grafana">
 </picture>
-
-<sub>[pascaii.github.io](https://pascaii.github.io) · [LinkedIn](https://www.linkedin.com/in/pascaii/)</sub>
